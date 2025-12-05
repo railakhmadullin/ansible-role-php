@@ -18,3 +18,9 @@ pm.max_requests = {{ item.pool_pm_max_requests | default(500, true) }}
 {% if item.pool_pm_status_path|length %}
 pm.status_path = {{ item.pool_pm_status_path }}
 {% endif %}
+{% if item.pool_pm_ping_path|length %}
+ping.path = {{ item.pool_pm_ping_path }}
+{% endif %}
+{% if item.pool_pm_ping_response|length %}
+ping.response = {{ item.pool_pm_ping_response }}
+{% endif %}
